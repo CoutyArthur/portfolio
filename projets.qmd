@@ -1,5 +1,5 @@
 ---
-title: "Scène 3D"
+title: "Mes projets"
 format:
   html:
     theme: cosmo
@@ -69,3 +69,24 @@ Cette scène représente une pieuvre sur son rocher imprimé en 3D, puis remodé
 ### À propos de cette scène
 
 Cette visualisation utilise **Three.js**
+
+
+## Moteur de rendu en temps réel
+
+{{< video videos/moteur3DVideo.mp4 >}}
+
+## Moteur de rendu différé
+![bunny cook-torrance](./images/bunny_cook_torrance.jpg)
+
+
+![bunny mirroire](./images/bunny_mirror.jpg)
+
+
+![bunny transparent](./images/bunny_transparent.jpg)
+
+
+![scène de conférence](./images/couty_IMAGE_ISIR.jpg)
+
+## Projet de jeu sur Unity
+
+{{< video videos/tapTimeBreakerVideo.mp4 width="350">}}

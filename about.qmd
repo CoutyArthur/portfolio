@@ -11,4 +11,5 @@ title: "À propos"
 ## Me contacter
 
 - 📧 Email : [arth.cty@gmail.com](mailto:arth.cty@gmail.com)
-- 🐙 GitHub : [github.com/CoutyArthur](https://github.com)
+- <i class="fa-brands fa-github"></i> GitHub : [github.com/CoutyArthur](https://github.com)
+- <i class="fa-brands fa-linkedin"></i> LinkedIn : [linkedin.com/in/arthur-couty](https://www.linkedin.com/in/arthur-couty-a60298228/)

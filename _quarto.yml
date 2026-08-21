@@ -13,10 +13,14 @@ website:
         text: Accueil
       - href: about.qmd
         text: À propos
-      - href: scene3D.qmd
-        text: Scene3D
+      - href: projets.qmd
+        text: Mes projets
   search: false
 format:
   html:
     theme: cosmo
     toc: true
+    css: style.css
+    include-in-header:
+      text: |
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">

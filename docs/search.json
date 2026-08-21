@@ -1,17 +1,38 @@
 [
   {
-    "objectID": "scene3D.html",
-    "href": "scene3D.html",
-    "title": "Scène 3D",
+    "objectID": "projets.html",
+    "href": "projets.html",
+    "title": "Mes projets",
     "section": "",
     "text": "Cette scène représente une pieuvre sur son rocher imprimé en 3D, puis remodéliser en utilisant de la photogrammétrie via RealityScan — cliquez-glissez pour orbiter, scroll pour zoomer. (Attendre 10 seconde que l’objet se charge)\n\nTHREE.JS · WebGL 🖱 drag · scroll\n\n\n\n\n\nCette visualisation utilise Three.js"
   },
   {
-    "objectID": "scene3D.html#scène-interactive-three.js",
-    "href": "scene3D.html#scène-interactive-three.js",
-    "title": "Scène 3D",
+    "objectID": "projets.html#scène-interactive-three.js",
+    "href": "projets.html#scène-interactive-three.js",
+    "title": "Mes projets",
     "section": "",
     "text": "Cette scène représente une pieuvre sur son rocher imprimé en 3D, puis remodéliser en utilisant de la photogrammétrie via RealityScan — cliquez-glissez pour orbiter, scroll pour zoomer. (Attendre 10 seconde que l’objet se charge)\n\nTHREE.JS · WebGL 🖱 drag · scroll\n\n\n\n\n\nCette visualisation utilise Three.js"
+  },
+  {
+    "objectID": "projets.html#moteur-de-rendu-en-temps-réel",
+    "href": "projets.html#moteur-de-rendu-en-temps-réel",
+    "title": "Mes projets",
+    "section": "Moteur de rendu en temps réel",
+    "text": "Moteur de rendu en temps réel"
+  },
+  {
+    "objectID": "projets.html#moteur-de-rendu-différé",
+    "href": "projets.html#moteur-de-rendu-différé",
+    "title": "Mes projets",
+    "section": "Moteur de rendu différé",
+    "text": "Moteur de rendu différé\n\n\n\nbunny cook-torrance\n\n\n\n\n\nbunny mirroire\n\n\n\n\n\nbunny transparent\n\n\n\n\n\nscène de conférence"
+  },
+  {
+    "objectID": "projets.html#projet-de-jeu-sur-unity",
+    "href": "projets.html#projet-de-jeu-sur-unity",
+    "title": "Mes projets",
+    "section": "Projet de jeu sur Unity",
+    "text": "Projet de jeu sur Unity"
   },
   {
     "objectID": "about.html",
@@ -32,7 +53,7 @@
     "href": "about.html#me-contacter",
     "title": "À propos",
     "section": "Me contacter",
-    "text": "Me contacter\n\n📧 Email : arth.cty@gmail.com\n🐙 GitHub : github.com/CoutyArthur"
+    "text": "Me contacter\n\n📧 Email : arth.cty@gmail.com\n GitHub : github.com/CoutyArthur\n LinkedIn : linkedin.com/in/arthur-couty"
   },
   {
     "objectID": "index.html",
