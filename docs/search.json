@@ -60,14 +60,7 @@
     "href": "index.html",
     "title": "Accueil",
     "section": "",
-    "text": "Bonjour ! Je suis Arthur Couty, étudiant en informatique graphique.\n\n\nDécrivez ici vos compétences principales, vos projets ou ce qui vous passionne.\n\n\n\n\n\n\n\n\n\n\nProjet\nDescription\n\n\n\n\nMoteur3D\ncréation d’un moteur 3D temps réel par rastérisation\n\n\nMoteur de lancer de Rayon\ncréation d’un moteur non temps réel par lancer de rayon\n\n\n\n\n\n\n\nutilisation d’OpenGl\nConnaissance sur le lancer de rayon\nConnaissance sur le rendu inverse"
-  },
-  {
-    "objectID": "index.html#ce-que-je-fais",
-    "href": "index.html#ce-que-je-fais",
-    "title": "Accueil",
-    "section": "",
-    "text": "Décrivez ici vos compétences principales, vos projets ou ce qui vous passionne."
+    "text": "Bonjour ! Je suis Arthur Couty, étudiant en informatique graphique à l’université de Limoges au sein du parcour ISICG .\n\n\n\n\n\n\n\n\n\nProjet\nDescription\n\n\n\n\nMoteur3D\ncréation d’un moteur 3D temps réel par rastérisation\n\n\nMoteur de lancer de Rayon\ncréation d’un moteur non temps réel par lancer de rayon\n\n\n\n\n\n\n\nutilisation d’OpenGl\nConnaissance sur le lancer de rayon\nConnaissance sur le rendu inverse"
   },
   {
     "objectID": "index.html#projets-récents",
