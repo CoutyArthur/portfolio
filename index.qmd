@@ -2,7 +2,7 @@
 title: "Accueil"
 ---
 
-# Bienvenue sur mon portfolio 👋
+# Bienvenue sur mon portfolio 
 
 Bonjour ! Je suis Arthur Couty, étudiant en informatique graphique à l'université de Limoges
 au sein du parcour ISICG .
@@ -13,11 +13,13 @@ au sein du parcour ISICG .
 |--------|-------------|
 | Moteur3D | création d'un moteur 3D temps réel par rastérisation |
 | Moteur de lancer de Rayon | création d'un moteur non temps réel par lancer de rayon |
+| Simulation d'extinction de feu | Simulation combianant la grille de d'Euler et un systeme de particule afin d'éteindre un feu |
 
 ## Compétences
 
 - utilisation d'OpenGl
 - Connaissance sur le lancer de rayon
 - Connaissance sur le rendu inverse
+- Connaissance sur la simulation temps-réel
 
 ---

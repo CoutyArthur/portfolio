@@ -90,3 +90,6 @@ Cette visualisation utilise **Three.js**
 ## Projet de jeu sur Unity
 
 {{< video videos/tapTimeBreakerVideo.mp4 width="350">}}
+
+## Projet de simulation d'extinction de feu avec three.js
+<iframe src="https://coutyarthur.github.io/simulationFeu/" width="100%" height="600" style="border:none;"></iframe>

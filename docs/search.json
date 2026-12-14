@@ -35,18 +35,25 @@
     "text": "Projet de jeu sur Unity"
   },
   {
+    "objectID": "projets.html#projet-de-simulation-dextinction-de-feu-avec-three.js",
+    "href": "projets.html#projet-de-simulation-dextinction-de-feu-avec-three.js",
+    "title": "Mes projets",
+    "section": "Projet de simulation d’extinction de feu avec three.js",
+    "text": "Projet de simulation d’extinction de feu avec three.js"
+  },
+  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "À propos",
     "section": "",
-    "text": "🎓 Licence d’informatique — Université de Limoges, 2023\n🎓 1ère année en Master d’informatique ghraphique — Université de Limoges, Master ISICG, 2026"
+    "text": "Licence d’informatique — Université de Limoges, 2023\n2ème année en Master d’informatique ghraphique — Université de Limoges, Master ISICG, 2026"
   },
   {
     "objectID": "about.html#formation",
     "href": "about.html#formation",
     "title": "À propos",
     "section": "",
-    "text": "🎓 Licence d’informatique — Université de Limoges, 2023\n🎓 1ère année en Master d’informatique ghraphique — Université de Limoges, Master ISICG, 2026"
+    "text": "Licence d’informatique — Université de Limoges, 2023\n2ème année en Master d’informatique ghraphique — Université de Limoges, Master ISICG, 2026"
   },
   {
     "objectID": "about.html#me-contacter",
@@ -60,20 +67,20 @@
     "href": "index.html",
     "title": "Accueil",
     "section": "",
-    "text": "Bonjour ! Je suis Arthur Couty, étudiant en informatique graphique à l’université de Limoges au sein du parcour ISICG .\n\n\n\n\n\n\n\n\n\nProjet\nDescription\n\n\n\n\nMoteur3D\ncréation d’un moteur 3D temps réel par rastérisation\n\n\nMoteur de lancer de Rayon\ncréation d’un moteur non temps réel par lancer de rayon\n\n\n\n\n\n\n\nutilisation d’OpenGl\nConnaissance sur le lancer de rayon\nConnaissance sur le rendu inverse"
+    "text": "Bonjour ! Je suis Arthur Couty, étudiant en informatique graphique à l’université de Limoges au sein du parcour ISICG .\n\n\n\n\n\n\n\n\n\nProjet\nDescription\n\n\n\n\nMoteur3D\ncréation d’un moteur 3D temps réel par rastérisation\n\n\nMoteur de lancer de Rayon\ncréation d’un moteur non temps réel par lancer de rayon\n\n\nSimulation d’extinction de feu\nSimulation combianant la grille de d’Euler et un systeme de particule afin d’éteindre un feu\n\n\n\n\n\n\n\nutilisation d’OpenGl\nConnaissance sur le lancer de rayon\nConnaissance sur le rendu inverse\nConnaissance sur la simulation temps-réel"
   },
   {
     "objectID": "index.html#projets-récents",
     "href": "index.html#projets-récents",
     "title": "Accueil",
     "section": "",
-    "text": "Projet\nDescription\n\n\n\n\nMoteur3D\ncréation d’un moteur 3D temps réel par rastérisation\n\n\nMoteur de lancer de Rayon\ncréation d’un moteur non temps réel par lancer de rayon"
+    "text": "Projet\nDescription\n\n\n\n\nMoteur3D\ncréation d’un moteur 3D temps réel par rastérisation\n\n\nMoteur de lancer de Rayon\ncréation d’un moteur non temps réel par lancer de rayon\n\n\nSimulation d’extinction de feu\nSimulation combianant la grille de d’Euler et un systeme de particule afin d’éteindre un feu"
   },
   {
     "objectID": "index.html#compétences",
     "href": "index.html#compétences",
     "title": "Accueil",
     "section": "",
-    "text": "utilisation d’OpenGl\nConnaissance sur le lancer de rayon\nConnaissance sur le rendu inverse"
+    "text": "utilisation d’OpenGl\nConnaissance sur le lancer de rayon\nConnaissance sur le rendu inverse\nConnaissance sur la simulation temps-réel"
   }
 ]

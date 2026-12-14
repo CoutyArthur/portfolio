@@ -5,8 +5,8 @@ title: "À propos"
 
 ## Formation
 
-- 🎓 **Licence d'informatique** — Université de Limoges, 2023
-- 🎓 **1ère année en Master d'informatique ghraphique** — Université de Limoges, Master ISICG, 2026
+-  **Licence d'informatique** — Université de Limoges, 2023
+-  **2ème année en Master d'informatique ghraphique** — Université de Limoges, Master ISICG, 2026
 
 ## Me contacter
 
